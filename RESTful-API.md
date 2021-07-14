@@ -80,3 +80,29 @@ outputFilePath|e.g.  C:\Users\lochana\chemid\sample.sdf|File path to output file
 
 [a] Possible values or examples are shown as a comma separated list
 
+## Table 5.  RESTful API Parameters of "id " Module
+### Request
+**Name**|**/rest/id/rank**
+:-----:|:-----:
+Description|Rank candidate compounds according to a composite score
+Method|POST
+Header|Content-Type: text/plain
+Body|x-www-form-urlencoded
+### Parameters
+**Key**|**Value[a]**|**Description**
+:-----:|:-----:|:-----:
+inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
+experimentalRI|e.g.  240|Experimental retention index (RI) value
+experimentalECOM50|e.g. 5.6|Experimental ECOM50 value
+experimentalCCS|e.g. 258.46|Experimental collision cross section (CCS) value
+cfmIDScore|e.g. 0.90|CFM-ID spectral matching score
+weightRI|e.g. 1.00|User specified RI weight (between 0 to 1)
+weightECOM50|e.g. 0.25|User specified ECOM50 weight (between 0 to 1)
+weightCCS|e.g. 0.50|User specified CCS weight (between 0 to 1)
+weightCFMID|e.g. 1.00|User specified CFMID weight (between 0 to 1)
+keepRI|True, False|Whether to include RI in the composite score
+keepECOM50|True, False|Whether to include ECOM50  in the composite score
+keepCCS|True, False|Whether to include CCS in the composite score
+keepCFMID|True, False|Whether to include CFMID in the composite score
+
+[a] Possible values or examples are shown as a comma separated list
