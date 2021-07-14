@@ -42,14 +42,14 @@ eliminateOverallCharges|True, False|Whether to remove compounds with an overall 
 ## Table 3.  RESTful API Parameters of "filter " Module
 ### Request
 **Name**|**/rest/filter/applyFilter**
-:-----:|:-----:
+-----|-----
 Description|Filter compounds according to qspr models
 Method|POST
 Header|Content-Type: text/plain
 Body|x-www-form-urlencoded
 ### Parameters
 **Key**|**Value[a]**|**Description**
-:-----:|:-----:|:-----:
+-----|-----|-----
 inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
 propertyFilePath|e.g.  C:\Users\lochana\Documents\property.txt|File path to property file
 propertyName|e.g. RI|Name of the property
@@ -61,14 +61,14 @@ error|e.g. 0.90|Error in the measurement
 ## Table 4.  RESTful API Parameters of "ms-match" Module
 ### Request
 **Name**|**/rest/msmatch/runCFMID**
-:-----:|:-----:
+-----|-----
 Description|Spectral matching with CFM-ID
 Method|POST
 Header|Content-Type: text/plain
 Body|x-www-form-urlencoded
 ### Parameters
 **Key**|**Value[a]**|**Description**
-:-----:|:-----:|:-----:
+-----|-----|-----
 inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
 spectrumFilePath|e.g.  C:\Users\lochana\Documents\spectrum.txt|File path to spectrum file
 ppmMassTolerance|e.g. 10|Mass tolerance in ppm
@@ -83,14 +83,14 @@ outputFilePath|e.g.  C:\Users\lochana\chemid\sample.sdf|File path to output file
 ## Table 5.  RESTful API Parameters of "id " Module
 ### Request
 **Name**|**/rest/id/rank**
-:-----:|:-----:
+-----|-----
 Description|Rank candidate compounds according to a composite score
 Method|POST
 Header|Content-Type: text/plain
 Body|x-www-form-urlencoded
 ### Parameters
 **Key**|**Value[a]**|**Description**
-:-----:|:-----:|:-----:
+-----|-----|-----
 inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
 experimentalRI|e.g.  240|Experimental retention index (RI) value
 experimentalECOM50|e.g. 5.6|Experimental ECOM50 value
