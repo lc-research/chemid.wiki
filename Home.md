@@ -1,4 +1,4 @@
-## ChemID 1.0
+## What is ChemID?
 
 <p align="justify">
 ChemID is a modular, extendable software platform for fully automated chemical
