@@ -18,3 +18,21 @@ fileFormat|sdf, zip|The format of the response data file
 location|e.g.  C:\Users\lochana\Documents\|Directory in which response data files are saved
 
 [a] Possible values or examples are shown as a comma separated list
+
+## Table 2.  RESTful API Parameters of "prefilter" Module
+### Request
+**Name**|**/rest/prefilter/applyPreFilters**
+-----|-----
+Description|Remove irrelevant chemical structures from downloaded data
+Method|POST
+Header|Content-Type: text/plain
+Body|x-www-form-urlencoded
+### Parameters 
+**Key**|**Value[a]**|**Description**
+:-----:|:-----:|:-----:
+inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to downloaded chemical structures file 
+removeHeavyIsotopes|True, False|Whether to remove heavy isotopes or not
+removeStereoisomers|True, False|Whether to remove stereoisomers or not
+keepCompounds|e.g. C, H, O|Keep compounds with any of user specified elements
+compoundMustContain|e.g. N, O|Keep compounds if they contain all of user specified elements
+eliminateOverallCharges|True, False|Whether to remove compounds with an overall charge 
