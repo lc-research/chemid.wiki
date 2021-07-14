@@ -1,3 +1,5 @@
+## # Table 1.  RESTful API Parameters of "structure" Module
+### ## Request
 **Name**|**/rest/structure/searchdb**
 :-----:|:-----:
 Description|Download chemical structures from databases
