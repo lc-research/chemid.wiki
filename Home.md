@@ -1,4 +1,3 @@
-# ChemID Wiki
 ## ChemID 1.0
 
 <p align="justify">
