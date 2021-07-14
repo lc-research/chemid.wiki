@@ -16,4 +16,5 @@ error|e.g. 0.5|Instrumental error of the mass spectrometer
 errorUnit|Da, ppm, ppb|Unit of the instrumental error
 fileFormat|sdf, zip|The format of the response data file
 location|e.g.  C:\Users\lochana\Documents\|Directory in which response data files are saved
+
 [a] Possible values or examples are shown as a comma separated list
