@@ -58,4 +58,25 @@ error|e.g. 0.90|Error in the measurement
 
 [a] Possible values or examples are shown as a comma separated list
 
+## Table 4.  RESTful API Parameters of "ms-match" Module
+### Request
+**Name**|**/rest/msmatch/runCFMID**
+:-----:|:-----:
+Description|Spectral matching with CFM-ID
+Method|POST
+Header|Content-Type: text/plain
+Body|x-www-form-urlencoded
+### Parameters
+**Key**|**Value[a]**|**Description**
+:-----:|:-----:|:-----:
+inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
+spectrumFilePath|e.g.  C:\Users\lochana\Documents\spectrum.txt|File path to spectrum file
+ppmMassTolerance|e.g. 10|Mass tolerance in ppm
+absMassTolerance|e.g. 0.01|Absolute mass tolerance in Daltons
+probabilityThreshold|e.g. 0.001|Probability below unlikely fragmentations are pruned
+scoreType|Jaccard, DotProduct|Scoring function for comparing spectra
+algorithm|cfmid|Mass spectra simulator
+outputFilePath|e.g.  C:\Users\lochana\chemid\sample.sdf|File path to output file
+
+[a] Possible values or examples are shown as a comma separated list
 
