@@ -15,3 +15,5 @@
 4. Execute the following command to run “structure” module
 
 `java -jar .\structure\target\structure-1.0.jar`
+
+5. Use a RESTful API client such as **PostMan** to test the API. Refer to RESTful API page for more information on POST parameters
