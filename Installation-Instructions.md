@@ -1,5 +1,3 @@
-# Installation Instructions
-
 1. Clone github repository of chemid
 
 `git clone https://github.com/lc-research/chemid.git`
