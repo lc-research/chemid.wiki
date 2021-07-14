@@ -38,3 +38,24 @@ compoundMustContain|e.g. N, O|Keep compounds if they contain all of user specifi
 eliminateOverallCharges|True, False|Whether to remove compounds with an overall charge
 
 [a] Possible values or examples are shown as a comma separated list
+
+## Table 3.  RESTful API Parameters of "filter " Module
+### Request
+**Name**|**/rest/filter/applyFilter**
+:-----:|:-----:
+Description|Filter compounds according to qspr models
+Method|POST
+Header|Content-Type: text/plain
+Body|x-www-form-urlencoded
+### Parameters
+**Key**|**Value[a]**|**Description**
+:-----:|:-----:|:-----:
+inputFilePath|e.g.  C:\Users\lochana\Documents\sample.sdf|File path to structure data file
+propertyFilePath|e.g.  C:\Users\lochana\Documents\property.txt|File path to property file
+propertyName|e.g. RI|Name of the property
+experimentalValue|e.g. 258.46|Experimental value of the property
+error|e.g. 0.90|Error in the measurement
+
+[a] Possible values or examples are shown as a comma separated list
+
+
